@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Empty State UI Upgrade</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <main class="page">
+    <header class="hero">
+      <h1>EMPTY STATE UI UPGRADE</h1>
+      <p>HTML | CSS</p>
+    </header>
+
+    <div class="comparison">
+      <section class="demo">
+        <h2>BASIC EMPTY STATE</h2>
+        <article class="empty-card basic-card">
+          <div class="basic-illustration" aria-hidden="true">
+            <svg viewBox="0 0 100 76" role="img">
+              <path d="M27 14h46l5 51H22z" fill="#fff" stroke="#777" stroke-width="2.2" stroke-linejoin="round"/>
+              <path d="M34 14l3-6h26l3 6" fill="none" stroke="#777" stroke-width="2" stroke-linecap="round"/>
+              <path d="M38 34l5 4m0-4l-5 4m19-4l5 4m0-4l-5 4" stroke="#777" stroke-width="2" stroke-linecap="round"/>
+              <path d="M42 51q8-8 16 0" fill="none" stroke="#777" stroke-width="2" stroke-linecap="round"/>
+              <path d="M12 23l5-3m-5 3l4 4m67-13l5-3m-5 3l4 4" stroke="#aaa" stroke-width="1.5" stroke-linecap="round"/>
+              <circle cx="50" cy="4" r="2" fill="#999"/>
+            </svg>
+          </div>
+          <h3>No Data Found</h3>
+          <p>There is no data available.<br>Please try again later.</p>
+        </article>
+      </section>
+
+      <section class="demo">
+        <h2>PREMIUM EMPTY STATE</h2>
+        <article class="empty-card premium-card">
+          <div class="premium-art" aria-hidden="true">
+            <span class="glow"></span>
+            <span class="spark spark-one">✦</span>
+            <span class="spark spark-two">·</span>
+            <span class="spark spark-three">✧</span>
+            <div class="magnifier">
+              <div class="lens">
+                <span class="eye eye-left"></span><span class="eye eye-right"></span>
+                <span class="tiny-smile"></span>
+              </div>
+              <span class="handle"></span>
+            </div>
+            <span class="floating-dot dot-one"></span><span class="floating-dot dot-two"></span>
+          </div>
+          <h3>No Data Found</h3>
+          <p>Looks like you haven't<br>added anything yet.<br>Let's get started!</p>
+          <button class="add-button" id="add-button" type="button"><i class="fa-solid fa-plus"></i> Add New Item</button>
+        </article>
+      </section>
+    </div>
+
+    <footer>FOLLOW FOR MORE UI INSPIRATION</footer>
+  </main>
+
+  <dialog class="add-dialog" id="add-dialog">
+    <form id="item-form" method="dialog">
+      <button class="dialog-close" type="button" id="dialog-close" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+      <h3>Add New Item</h3>
+      <p>Create your first item to populate this empty state.</p>
+      <label for="item-name">Item name</label>
+      <input id="item-name" name="itemName" placeholder="Enter item name" required maxlength="60">
+      <div class="dialog-actions">
+        <button class="cancel-button" type="button" id="cancel-button">Cancel</button>
+        <button class="create-button" type="submit">Create Item</button>
+      </div>
+    </form>
+  </dialog>
+  <script src="js/app.js"></script>
+</body>
+</html>

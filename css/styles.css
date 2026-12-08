@@ -1,0 +1,49 @@
+:root{--page:#f7f8fb;--ink:#292a32;--muted:#858791;--green:#19c783;--green-dark:#12ae70}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;padding:35px 15px 40px;background:var(--page);color:var(--ink);font-family:Inter,Arial,sans-serif}
+.page{width:min(100%,440px);margin:auto}
+.hero{text-align:center;margin-bottom:26px}
+.hero h1{font-size:clamp(22px,5.8vw,31px);line-height:1.08;letter-spacing:-.5px;color:#2875ed;font-weight:900;margin:0}
+.hero p{font-size:12px;font-weight:900;color:#16161c;margin:5px 0 0}
+.comparison{display:grid;grid-template-columns:1fr 1fr;gap:13px}
+.demo h2{text-align:center;font-size:13px;font-weight:900;color:#111;margin:0 0 12px}
+.empty-card{height:260px;border-radius:14px;background:#fff;box-shadow:0 9px 22px #0000000b;border:1px solid #f0f0f2;display:flex;flex-direction:column;align-items:center;text-align:center;position:relative;overflow:hidden}
+.basic-card{justify-content:center;padding:16px 8px}
+.basic-illustration{width:68px;height:58px;margin-bottom:4px}
+.basic-illustration svg{width:100%;height:100%}
+.empty-card h3{font-size:12px;font-weight:800;color:#292a32;margin:3px 0 5px}
+.empty-card p{font-size:8px;line-height:1.55;color:#858791;margin:0}
+.premium-card{height:285px;padding:14px 10px 12px;justify-content:flex-start}
+.premium-art{height:112px;width:100%;position:relative;flex:0 0 112px}
+.glow{position:absolute;width:130px;height:110px;right:-34px;top:-54px;border-radius:50%;background:radial-gradient(circle,#d9fff1 0,rgba(217,255,241,.35) 48%,transparent 72%)}
+.magnifier{position:absolute;left:50%;top:26px;transform:translateX(-50%);width:54px;height:67px}
+.lens{position:absolute;left:5px;top:0;width:42px;height:42px;border-radius:50%;background:linear-gradient(145deg,#fff,#f4f7f8);border:2px solid #dfe5e8;box-shadow:0 5px 12px #87959b20}
+.eye{position:absolute;top:15px;width:4px;height:4px;border-radius:50%;background:#a7b2b8}
+.eye-left{left:12px}.eye-right{right:12px}
+.tiny-smile{position:absolute;left:15px;top:22px;width:9px;height:5px;border-bottom:1.5px solid #9aa7ad;border-radius:0 0 10px 10px}
+.handle{position:absolute;width:9px;height:28px;left:39px;top:34px;border-radius:7px;background:linear-gradient(90deg,#d2d8dc,#aeb9bf);transform:rotate(-42deg);transform-origin:top center;box-shadow:2px 3px 5px #8e9ba129}
+.spark{position:absolute;color:#c4d8d4;font-size:16px}
+.spark-one{left:23%;top:17px}.spark-two{right:22%;top:42px;font-size:24px}.spark-three{right:30%;top:8px;font-size:13px}
+.floating-dot{position:absolute;width:5px;height:5px;border-radius:50%;background:#d5e8e2}
+.dot-one{left:29%;top:69px}.dot-two{right:25%;top:78px;width:3px;height:3px}
+.premium-card h3{font-size:12px;margin:0 0 5px}
+.premium-card p{font-size:8px;line-height:1.5}
+.add-button{height:29px;margin-top:11px;padding:0 16px;border:0;border-radius:7px;background:linear-gradient(100deg,#19c783,#13b875);color:#fff;font:700 8px Inter;cursor:pointer;box-shadow:0 5px 12px #19c78333;transition:.2s}
+.add-button:hover{transform:translateY(-2px);filter:brightness(.97)}
+.add-button i{margin-right:4px}
+footer{text-align:center;color:#2875ed;font-size:clamp(16px,4.3vw,21px);font-weight:900;margin:29px 0 0}
+.add-dialog{width:min(90vw,330px);border:1px solid #eee;border-radius:16px;padding:0;box-shadow:0 20px 60px #0003}
+.add-dialog::backdrop{background:#20202b66;backdrop-filter:blur(3px)}
+.add-dialog form{padding:22px;position:relative;display:grid;gap:9px}
+.dialog-close{position:absolute;right:13px;top:12px;width:27px;height:27px;border:0;border-radius:8px;background:#f5f5f7;color:#777;cursor:pointer}
+.add-dialog h3{font-size:16px;margin:0}
+.add-dialog p{font-size:10px;color:#858791;margin:0 0 5px}
+.add-dialog label{font-size:10px;font-weight:600}
+.add-dialog input{height:38px;border:1px solid #e5e5eb;border-radius:8px;padding:0 10px;font:11px Inter;outline:none}
+.add-dialog input:focus{border-color:#19c783;box-shadow:0 0 0 3px #19c78318}
+.dialog-actions{display:flex;justify-content:flex-end;gap:7px;margin-top:7px}
+.dialog-actions button{height:32px;padding:0 12px;border-radius:7px;font:600 9px Inter;cursor:pointer}
+.cancel-button{border:1px solid #e8e8ed;background:#fff;color:#777}
+.create-button{border:0;background:#19c783;color:#fff}
+@media(max-width:380px){body{padding:26px 10px}.comparison{gap:9px}.empty-card{height:245px}.premium-card{height:270px;padding-left:7px;padding-right:7px}.demo h2{font-size:11px}.hero h1{font-size:22px}}
+\n.created-icon{width:42px;height:42px;border-radius:50%;background:#e7fff4;color:#19b978;display:grid;place-items:center;font-size:18px;margin:48px 0 12px}\n.premium-card:has(.created-icon){justify-content:flex-start}\n
